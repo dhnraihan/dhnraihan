@@ -2,9 +2,12 @@
 [<img src='https://github.com/dhnraihan/dhnraihan/blob/main/my.gif' alt='Raihan'>](https://github.com/dhnraihan/)
 
 
-# 💫 About Me:
-👯 I’m looking to collaborate on various open-source projects.<br>🤝 I’m looking for help with Project building and helpful reviews.<br>🌱 I’m currently learning full-stack and doing Opensource.<br>💬 Ask me about Django, and I will, ans you 😊.<br>⚡ Fun fact is that everything is funny 😊.
-
+# 💫 About Me
+🚀 Python/Django Full-Stack Developer and founder of [VectraCraft](https://vectracraft.dev).<br>
+🛠️ I build SaaS and fintech web apps with Django, PostgreSQL, HTMX, Alpine.js and Tailwind CSS.<br>
+🔭 Recent work: [ManageAML](https://manageaml.com.au) (AML/CTF compliance SaaS) and [Owly](https://owly.com.au) (loan-broker matching platform).<br>
+👯 Open to remote roles, freelance projects and open-source collaboration (UTC+6).<br>
+💬 Ask me about Django, deployment and CI/CD.
 
 ## 🌐 Socials:
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/raihanrhn) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61569202101428) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/raihan-5b1071167) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/Dhn_Raihan) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/dhn-raihan) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@dhn_raihan) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/Dhn_-Raihan) 

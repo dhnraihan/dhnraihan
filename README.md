@@ -5,7 +5,6 @@
 # 💫 About Me
 🚀 Python/Django Full-Stack Developer and founder of [VectraCraft](https://vectracraft.dev).<br>
 🛠️ I build SaaS and fintech web apps with Django, PostgreSQL, HTMX, Alpine.js and Tailwind CSS.<br>
-🔭 Recent work: [ManageAML](https://manageaml.com.au) (AML/CTF compliance SaaS) and [Owly](https://owly.com.au) (loan-broker matching platform).<br>
 👯 Open to remote roles, freelance projects and open-source collaboration (UTC+6).<br>
 💬 Ask me about Django, deployment and CI/CD.
 
